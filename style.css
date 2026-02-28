@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff8f0;
+    color: #333;
+    text-align: center;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #f4a261;
+    color: white;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+/* Seção */
+section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Botões interativos */
+button.toggle {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    border: none;
+    background-color: #e76f51;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.toggle:hover {
+    background-color: #d65a3f;
+}
+
+/* Conteúdo que abre */
+.content {
+    display: none;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    margin-top: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.08);
+}
+
+/* Lista alinhada corretamente */
+.content ul {
+    text-align: left;
+    max-width: 400px;
+    margin: 15px auto;
+    padding-left: 20px;
+}
+
+.content ul li {
+    margin-bottom: 8px;
+}
+
+/* ABCDE */
+.abcde-item {
+    margin-bottom: 30px;
+}
+
+.abcde-item img {
+    width: 230px;
+    max-width: 90%;
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.abcde-item p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* ALERTA DE PROCURE AJUDA */
+.alerta-ajuda {
+    background-color: #ffe5e5;
+    border: 3px solid #d62828;
+    color: #a4161a;
+    font-weight: bold;
+    padding: 18px;
+    border-radius: 12px;
+    margin: 25px auto;
+    font-size: 18px;
+    max-width: 500px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #f4a261;
+    color: white;
+    margin-top: 30px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+
+    button.toggle {
+        font-size: 15px;
+    }
+
+    .abcde-item img {
+        width: 200px;
+    }
+
+    .alerta-ajuda {
+        font-size: 16px;
+        padding: 15px;
+    }
+}
